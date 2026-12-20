@@ -34,5 +34,7 @@ jobs:
         run: node tests/evidence_explorer.test.cjs
       - name: Check deterministic evidence audits
         run: node tests/evidence_audit.test.cjs
+      - name: Check strict supercapacitive swing adsorption filtering
+        run: node tests/supercapacitive_swing_adsorption.test.cjs
       - name: Check verified offline shell
         run: node tests/service_worker.test.cjs
