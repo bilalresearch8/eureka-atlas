@@ -1,7 +1,7 @@
 'use strict';
-// v24: cache verified same-origin shell resources only. Absent assets must not
+// v25: cache verified same-origin shell resources only. Absent assets must not
 // break service-worker installation, and JS/CSS requests must never get HTML.
-const CACHE='eureka-atlas-v24-20261220-ssa-shell';
+const CACHE='eureka-atlas-v25-20261220-ssa-integrity-shell';
 const SHELL=[
   './index.html','./benchmark-lab.css','./benchmark-fallback.js','./benchmark-lab.js',
   './benchmark-targets.css','./benchmark-targets.js','./scaleup-studio.css',
