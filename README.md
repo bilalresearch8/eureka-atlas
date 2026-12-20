@@ -9,9 +9,11 @@
 
 No installation is required. Open the link in a modern browser, apply the recommended setup, choose your topics, journals, patents, and date range, then run the search.
 
-**Current public release:** v23
+**Current public release:** v24
 
 Eureka Atlas searches exact elite journals and patent sources, verifies publication dates, ranks unseen records, extracts quantitative evidence, identifies scale-up risks, and stores every delivered result in a local no-repeat research database.
+
+**v24 search-integrity hotfix:** the Supercapacitive Swing Adsorption theme now uses a strict phrase/concept gate before relevance scoring. Papers about generic supercapacitors, pressure/temperature swing adsorption, activated-carbon adsorption, or unrelated electrochemical carbon capture are rejected unless the retrieved title/abstract/subject evidence explicitly contains the supercapacitive + swing adsorption concept. The same protection applies to previously saved custom SSA themes.
 
 Eureka Atlas runs as a public, browser-based scientific research workspace.
 
